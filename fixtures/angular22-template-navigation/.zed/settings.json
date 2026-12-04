@@ -1,0 +1,6 @@
+{
+  "languages": {
+    "HTML": { "language_servers": ["angular", "..."] },
+    "TypeScript": { "language_servers": ["angular", "..."] }
+  }
+}
